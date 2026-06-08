@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "571162368470",
+    "project_id": "warung-sembako-dev",
+    "storage_bucket": "warung-sembako-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571162368470:android:bfbc3b4eae4acf6c02ac77",
+        "android_client_info": {
+          "package_name": "com.sembako.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtzxxrOJuYc8vCU-gopE6ZK_F8uT0W8Cc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571162368470:android:9f551360ef71d48002ac77",
+        "android_client_info": {
+          "package_name": "com.warung.sembako"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtzxxrOJuYc8vCU-gopE6ZK_F8uT0W8Cc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,24 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "warung-sembako-dev",
+          "appId": "1:571162368470:android:9f551360ef71d48002ac77",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "warung-sembako-dev",
+          "configurations": {
+            "android": "1:571162368470:android:9f551360ef71d48002ac77",
+            "ios": "1:571162368470:ios:ced45fdf7fa9c9cf02ac77",
+            "web": "1:571162368470:web:c7ba97041ff8277102ac77",
+            "windows": "1:571162368470:web:4c2fc3dbbaafd49c02ac77"
+          }
+        }
+      }
+    }
+  }
+}
